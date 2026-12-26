@@ -25,8 +25,17 @@ on the VIEW project, funded by [Schmidt Sciences](https://www.schmidtsciences.or
 | [DuckDB community extensions](https://github.com/duckdb/community-extensions/pull/3025) | `ng_postcode`, my Rust extension to validate, format and group Nigerian postcodes in SQL |
 | [validates_zipcode](https://github.com/dgilperez/validates_zipcode/pull/75) | The new postcodes for Rails apps |
 | [brick/postcode](https://github.com/brick/postcode/pull/25) | Validation and formatting of the new postcodes in PHP |
+| [o-timeusediary](https://github.com/andreifoldes/o-timeusediary/pulls?q=is%3Apr+is%3Amerged+author%3AAdeniyikayodee) | Autosave with draft recovery, automated accessibility testing and a data loss fix for a time-use research tool |
+| [Google's address data](https://github.com/google/libaddressinput/issues/255) | Reported the outdated Nigerian postcode format; Google updated it |
+| [Nominatim](https://github.com/osm-search/Nominatim/issues/4217) | Reported the same gap in OpenStreetMap's geocoder; fixed by the maintainers |
+| [Laravel Postal Code Validation](https://github.com/axlon/laravel-postal-code-validation/issues/51) | Reported the same gap; fixed in v3.11.0 |
+| [MCP Financial Services Interest Group](https://github.com/modelcontextprotocol/financial-services-interest-group/pulls?q=is%3Apr+is%3Amerged+author%3AAdeniyikayodee) | Documentation link and rendering fixes |
+| [OpenUK Space Tech Radar](https://github.com/OpenUK/space-tech-radar/pull/13) | Digital Earth Africa on the Earth observation radar |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/pull/15625) | `ng-postcode` in the MCP server list |
+| [The Socioscope](https://github.com/TheSocioscope/frontend/pulls?q=is%3Apr+is%3Amerged+author%3AAdeniyikayodee) | Frontend redesign and summaries for 25 projects |
+| [Geohazards Risk Mapping Initiative](https://github.com/georiskmap/official-website/pulls?q=is%3Apr+is%3Amerged+author%3AAdeniyikayodee) | Website updates, and the [Katcha Ward flood mapping page](https://github.com/Georiskmap22/official-website/pull/12) |
 
-I also reported the outdated postcode format to [Google's address data](https://github.com/google/libaddressinput/issues/255), [Laravel Postal Code Validation](https://github.com/axlon/laravel-postal-code-validation/issues/51) and [Nominatim](https://github.com/osm-search/Nominatim/issues/4217), and their maintainers updated it.
+Open pull requests: [validator.js](https://github.com/validatorjs/validator.js/pull/2904), [Magento](https://github.com/magento/magento2/pull/41452), [Riverlabs](https://github.com/ICHydro/Riverlabs/pulls?q=is%3Apr+is%3Aopen+author%3AAdeniyikayodee) and [o-timeusediary](https://github.com/andreifoldes/o-timeusediary/pulls?q=is%3Apr+is%3Aopen+author%3AAdeniyikayodee).
 
 ## My approach to science: Technology & Society
 
