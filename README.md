@@ -1,6 +1,6 @@
 # Kayode Adeniyi
 
-PhD Engineering researcher at [Imperial College London](https://www.imperial.ac.uk/) (Shawki Saad Scholar),
+AI Research Engineer and PhD Engineering researcher at [Imperial College London](https://www.imperial.ac.uk/) (Shawki Saad Scholar),
 on the VIEW project, funded by [Schmidt Sciences](https://www.schmidtsciences.org/).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kadeniyi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kadeniyi)
